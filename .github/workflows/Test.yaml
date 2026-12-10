@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(inputs.build-matrix) }}
-    uses: canonical/oci-factory/.github/workflows/Test-Rock.yaml@4f112a090d0de5c1b6acd072e4ab53353fb50977 # main
+    uses: canonical/oci-factory/.github/workflows/Test-Rock.yaml@cc1854f26271de7889b41a221326aec71aeda1f2 # main
     with:
       oci-archive-name: ${{ matrix.artifact-name }}
     secrets:
